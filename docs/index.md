@@ -3,7 +3,7 @@ layout: default
 ---
 
 # World Model and Embodied AI arxiv Papers
-### Updated on 2026.11.23
+### Updated on 2026.11.30
 <details>
 
 <summary> 1-World Model </summary>
